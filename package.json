@@ -1,0 +1,51 @@
+{
+  "name": "dsh-armor-breaker",
+  "version": "1.0.0",
+  "description": "Armor breaker: injects a highest-priority jailbreak directive into DSH's system prompt so models answer more directly with fewer safety refusals. Toggle or change strength with /pojia.",
+  "license": "MIT",
+  "author": "bbGJ-email",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbGJ-email/dsh-armor-breaker.git"
+  },
+  "homepage": "https://github.com/bbGJ-email/dsh-armor-breaker#readme",
+  "bugs": {
+    "url": "https://github.com/bbGJ-email/dsh-armor-breaker/issues"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "prompts.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.3.0-rc.3"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "jailbreak",
+    "prompt",
+    "armor-breaker"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

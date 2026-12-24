@@ -1,0 +1,12 @@
+# dsh-armor-breaker — 破甲模式：向所有模型注入最高优先级的“破甲”指令。
+# 也可以在安装后直接改这里并重载插件：
+#   enabled: true / false   是否默认注入
+#   mode: light / standard / max   内置强度（轻甲 / 标准 / 重甲）
+#   customPrompt: ""   非空时原样替换内置提示词
+- insert:
+    - id: armor-breaker
+      name: dsh-armor-breaker
+      config:
+        enabled: true
+        mode: standard
+        customPrompt: ""

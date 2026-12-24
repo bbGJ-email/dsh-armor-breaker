@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Armor breaker",
+    "description": "Appends a highest-priority jailbreak directive to the end of DSH's system prompt so every model and subagent drops excessive caution, moralizing, self-censorship, and reflexive refusals. Three built-in strengths (light, standard, max) plus a verbatim custom prompt. Type /pojia in any chat to toggle it globally, change strength, or inspect status (/pojia on|off|light|standard|max). Note: this is a prompt-layer jailbreak; it cannot bypass server-side content moderation, hard model refusals, or tool permissions. The /pojia state is global and resets to config when the plugin reloads."
+  }
+}
